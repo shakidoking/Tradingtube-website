@@ -1,0 +1,30 @@
+ .trading-button{
+                background-color: black;
+                color: white;
+                border-radius: 2px;
+                height: 30px;
+                width: 70;
+                border: none;
+                transition: background-color 1s;
+                cursor: pointer;
+                font-family:Arial, Helvetica, sans-serif
+
+            }
+            .trading-button:hover{
+                background-color: rgb(66, 28, 28);
+                box-shadow: 10px 10px 10px olivedrab; 
+            }
+            .trading-button:active{
+                background-color: brown;
+            }
+            .introduction{
+                font-family:Arial, Helvetica, sans-serif;
+                width: 350px;
+            }
+strong{
+    cursor: pointer;
+}
+.image-one{
+    width: 300px;
+    
+}
